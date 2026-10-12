@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Product Team Sprint: customizing a coffee order — ZoeXu</title>
+<meta name="description" content="A reflection on designing the drink-customization screen for the SpeedyBeans Coffee product sprint.">
+<link rel="stylesheet" href="https://cdn.simplecss.org/simple.min.css">
+<link rel="stylesheet" href="../css/custom.css">
+</head>
+
+<body>
+
+<header>
+  <h1>ZoeXu</h1>
+  <nav>
+    <a href="../index.html">Home</a>
+    <a href="index.html" aria-current="page">Log</a>
+    <a href="../project.html">Project</a>
+    <a href="../about.html">About</a>
+  </nav>
+</header>
+
+<main>
+
+<article>
+
+  <h2>Product Team Sprint: customizing a coffee order</h2>
+  <p><time datetime="2026-10-07">October 7, 2026</time> · Week 6</p>
+
+  <p>
+    In our Product Team Sprint, we designed a mobile ordering flow for
+    SpeedyBeans Coffee. I designed Screen 2, the drink-customization screen.
+    My goal was to make the choices needed for an order clear without turning a
+    small screen into a long form.
+  </p>
+
+  <h3>My screen</h3>
+
+  <p>
+    I started with the basic choices: drink size, milk, syrup, the current
+    price, and a button to review the order. In the next version, I made Medium
+    and whole milk the default, showed an immediate price change when oat milk
+    was selected, and included an unavailable-ingredient state. I also added a
+    pickup choice before the order review, so a customer could indicate whether
+    they or someone else would collect the drink.
+  </p>
+
+  <figure>
+    <img src="../images/speedybeans-screen2-states.png"
+         width="1468" height="1024"
+         alt="Three versions of the SpeedyBeans drink-customization screen. The first shows the default medium drink with whole milk for $5.50, the second selects oat milk and updates the price to $6.25, and the third marks oat milk as unavailable and shows an explanation.">
+    <figcaption>
+      Three states of my Screen 2: the default order, an oat-milk selection
+      with an updated price, and an unavailable-ingredient state.
+    </figcaption>
+  </figure>
+
+  <p>
+    The revisions taught me that a customization screen has to explain the
+    consequences of a choice as the choice is made. A price that changes after
+    a customer reaches checkout, or an unavailable ingredient that appears too
+    late, makes the flow feel unreliable. I tried to keep the selected state,
+    price, and next action visible together.
+  </p>
+
+  <figure>
+    <img src="../images/speedybeans-screen2-pickup.png"
+         width="300" height="651"
+         alt="The SpeedyBeans drink-customization screen with medium size and oat milk selected. Below the customization choices, a customer can choose whether someone else will pick up the drink or whether they will collect it themselves.">
+    <figcaption>
+      The later version adds the pickup-person choice before the customer
+      reviews the order.
+    </figcaption>
+  </figure>
+
+  <h3>What I would improve</h3>
+
+  <p>
+    I designed the normal path and one unavailable-ingredient state, but I did
+    not test whether someone could complete the screen quickly or understand it
+    without explanation. I would test the flow against a 60-second ordering
+    goal and add clearer required-field, empty-name, keyboard, and error
+    states. I would also reduce some empty space and shorten the pickup copy so
+    the important choices stay near the top of the screen.
+  </p>
+
+  <h3>Working as a team</h3>
+
+  <p>
+    Dividing the product into five screens gave everyone a clear responsibility,
+    but it also meant that we worked more in parallel than together. We shared a
+    Material 3 visual language and a purple palette, yet we did not spend enough
+    time agreeing on the details that travel across screens. For example, the
+    deck ended up with different order numbers, store names, drink names, and
+    rules for what information a pickup person needs.
+  </p>
+
+  <p>
+    That was the main weakness of our process. My screen could be internally
+    consistent while still feeling disconnected from the checkout and pickup
+    screens. Next time, I would begin with a short team working session to set
+    shared sample data, frame sizes, pickup rules, and the wording for key
+    messages. Then we could review the complete flow together between rounds,
+    instead of mainly reviewing individual screens near the end.
+  </p>
+
+  <p><a href="index.html">Back to the log</a></p>
+
+</article>
+
+</main>
+
+<footer>
+  <p>ZoeXu. UT330, Taubman College, Fall 2026.</p>
+</footer>
+
+</body>
+</html>
